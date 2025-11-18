@@ -32,7 +32,8 @@ var uploadCmd = &cobra.Command{
 			"http://104.196.238.89:5678",
 			"http://34.57.99.219:5678",
 			"http://34.55.197.204:5678",
-		}, "min", true)
+			"http://34.133.200.179:5678",
+		}, "max", true)
 		if err != nil {
 			log.Fatalf("select nodes error: %v", err)
 		}
@@ -61,7 +62,7 @@ var uploadCmd = &cobra.Command{
 			FullTrusted:      false,
 			NRetries:         10,
 			TaskSize:         10,
-			Method:           "max",
+			Method:           "10",
 		})
 		if err != nil {
 			log.Fatalf("upload file error: %v", err)
